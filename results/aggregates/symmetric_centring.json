@@ -1,0 +1,1039 @@
+{
+  "analysis": "HCP primary under identical per-clip centring of TRIBE and upstream features",
+  "aggregate_only": true,
+  "prespecification": "symmetric per-clip centring prespecification (fixed before scoring)",
+  "entry_point": "symmetric per-clip centring sensitivity analysis",
+  "grids": {
+    "ranks": [
+      5,
+      10,
+      20,
+      30,
+      50,
+      100,
+      300,
+      600,
+      1000
+    ],
+    "alphas": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0
+    ]
+  },
+  "one_change": "each retained clip block of both feature arrays minus its own column mean, applied where run loads the bundle",
+  "baseline_reproduction": {
+    "status": "reproduced",
+    "max_abs_difference": 6.938893903907228e-18,
+    "n_fields": 144,
+    "missing_fields": [],
+    "fields_above_1e-6": [],
+    "tolerances": {
+      "reproduced": 1e-06,
+      "numerical": 0.0005
+    }
+  },
+  "receipts": {
+    "arrays": {
+      "clip_blocks": {
+        "rows": {
+          "MOVIE1": 698,
+          "MOVIE2": 720,
+          "MOVIE3": 692,
+          "MOVIE4": 703
+        },
+        "n_blocks": {
+          "MOVIE1": 4,
+          "MOVIE2": 3,
+          "MOVIE3": 4,
+          "MOVIE4": 3
+        },
+        "sealed_tribe_block_mean_ratio": {
+          "MOVIE1": 8.175751461913773e-08,
+          "MOVIE2": 1.0607183523396773e-07,
+          "MOVIE3": 8.313382877104857e-08,
+          "MOVIE4": 4.873732941879176e-08
+        }
+      },
+      "tribe_unchanged_max_rel_change": 1.0607183523948877e-07,
+      "upstream_block_mean_ratio": {
+        "before": {
+          "MOVIE1": 0.9495641860159968,
+          "MOVIE2": 0.9489383297832104,
+          "MOVIE3": 0.9482383425096057,
+          "MOVIE4": 0.9528588228749902
+        },
+        "after": {
+          "MOVIE1": 1.6525031327102867e-16,
+          "MOVIE2": 1.1601007898626046e-16,
+          "MOVIE3": 8.325741995005744e-17,
+          "MOVIE4": 2.2132750882050998e-16
+        }
+      },
+      "dtypes_kept": true
+    },
+    "array_checks": {
+      "clip_blocks_match_sealed_tribe": true,
+      "tribe_unchanged": true,
+      "upstream_centred": true,
+      "dtypes_kept": true
+    },
+    "execution_path": {
+      "original": {
+        "call_counts": {
+          "projections": 8,
+          "selections": 40,
+          "scorings": 40
+        },
+        "inputs_are_expected_objects": true,
+        "input_block_mean_ratio_max": {
+          "tribe": 1.0607183523396773e-07,
+          "upstream": 0.9528588228749902
+        },
+        "held_out_component_block_mean_max_sd": {
+          "tribe": 6.096066888010145e-05,
+          "upstream": 2.597953144922425
+        },
+        "recorder_alignment_max_abs": 0.0
+      },
+      "corrected": {
+        "call_counts": {
+          "projections": 8,
+          "selections": 40,
+          "scorings": 40
+        },
+        "inputs_are_expected_objects": true,
+        "input_block_mean_ratio_max": {
+          "tribe": 4.1539218895684187e-16,
+          "upstream": 2.2132750882050998e-16
+        },
+        "held_out_component_block_mean_max_sd": {
+          "tribe": 2.5629216263380732e-14,
+          "upstream": 5.139956257226466e-15
+        },
+        "recorder_alignment_max_abs": 0.0
+      }
+    },
+    "path_checks": {
+      "call_counts": true,
+      "inputs_are_the_corrected_arrays": true,
+      "corrected_inputs_centred": true,
+      "corrected_held_out_components_centred": true,
+      "baseline_upstream_not_centred": true,
+      "recorder_alignment": true
+    }
+  },
+  "comparison": {
+    "original": {
+      "own_accuracy": {
+        "tribe": {
+          "family_equal_mean": 0.04441415272645382,
+          "ci95_family_bootstrap": [
+            0.04025492820867463,
+            0.04854352201624763
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.01670988553188354,
+            "q25": 0.028616326642072747,
+            "q50": 0.04490576592646557,
+            "q75": 0.05950374211180716,
+            "q90": 0.06970696119800497
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.020530707196678384,
+          "ci95_family_bootstrap": [
+            0.01842032950198411,
+            0.022630520442394896
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.00730789840079841,
+            "q25": 0.012623508571642829,
+            "q50": 0.019036093914205476,
+            "q75": 0.027795248832746873,
+            "q90": 0.03432838287652582
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.023883445529775435,
+          "ci95_family_bootstrap": [
+            0.02043823947996835,
+            0.027307635878109908
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 83,
+          "family_quantiles": {
+            "q10": 0.004089062539164997,
+            "q25": 0.012005236034164774,
+            "q50": 0.023854379116839068,
+            "q75": 0.03559264820250033,
+            "q90": 0.04738229686958696
+          }
+        }
+      },
+      "specificity": {
+        "tribe": {
+          "family_equal_mean": 0.04244384187638157,
+          "ci95_family_bootstrap": [
+            0.038056706438138535,
+            0.04690785117302817
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.0168451371508955,
+            "q25": 0.024432223166147127,
+            "q50": 0.041583183764546394,
+            "q75": 0.060426588178189446,
+            "q90": 0.06947569967534643
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.020105372855866343,
+          "ci95_family_bootstrap": [
+            0.017627032814495958,
+            0.02258903438813162
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 85,
+          "family_quantiles": {
+            "q10": 0.005472968265034723,
+            "q25": 0.011136030009601137,
+            "q50": 0.019585502033049595,
+            "q75": 0.02876103381652501,
+            "q90": 0.03616519730018787
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.02233846902051522,
+          "ci95_family_bootstrap": [
+            0.018325806083965206,
+            0.02645951852992311
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 80,
+          "family_quantiles": {
+            "q10": 0.0008092128070311595,
+            "q25": 0.008344142390436383,
+            "q50": 0.021867412083444313,
+            "q75": 0.035619965550547236,
+            "q90": 0.043579638124257414
+          }
+        },
+        "per_movie_difference": {
+          "MOVIE1": 0.017714144044987886,
+          "MOVIE2": 0.026180496970068835,
+          "MOVIE3": 0.017982991762435587,
+          "MOVIE4": 0.02747624330456858
+        },
+        "decision": {
+          "rule": "PASS when the paired family-bootstrap interval excludes zero and at least three of four held-out runs are positive",
+          "paired_ci_excludes_zero": true,
+          "positive_runs": 4,
+          "n_positive_families": 80
+        }
+      },
+      "all_nonrelative": {
+        "definition": "own correlation minus the mean correlation from every eligible nonrelative decoder in the same outer fold, read from the same fitted predictions",
+        "tribe": {
+          "family_equal_mean": 0.042625200280420376,
+          "ci95_family_bootstrap": [
+            0.03861224344670425,
+            0.0467038915526821
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.017822610379069223,
+            "q25": 0.02709508052705268,
+            "q50": 0.04397247623192548,
+            "q75": 0.05751999346943369,
+            "q90": 0.06590643959075083
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.019944433328620864,
+          "ci95_family_bootstrap": [
+            0.01786799947797637,
+            0.0220900292717334
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.006869410516983507,
+            "q25": 0.013303076050860538,
+            "q50": 0.01859993442709168,
+            "q75": 0.026883600985504276,
+            "q90": 0.034223800289954864
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.022680766951799512,
+          "ci95_family_bootstrap": [
+            0.019229110182663597,
+            0.026018593802784762
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 83,
+          "family_quantiles": {
+            "q10": 0.002626907876729285,
+            "q25": 0.010157014217559001,
+            "q50": 0.022959237192051552,
+            "q75": 0.03471548536533704,
+            "q90": 0.044546157764154395
+          }
+        }
+      },
+      "selection": {
+        "tribe": {
+          "per_held_out_movie": {
+            "MOVIE1": {
+              "by_rank": {
+                "5": 26,
+                "10": 45,
+                "20": 25,
+                "30": 21,
+                "50": 24,
+                "100": 17,
+                "300": 9,
+                "600": 4,
+                "1000": 3
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.6724137931034483
+            },
+            "MOVIE2": {
+              "by_rank": {
+                "5": 16,
+                "10": 52,
+                "20": 38,
+                "30": 27,
+                "50": 13,
+                "100": 10,
+                "300": 10,
+                "600": 6,
+                "1000": 2
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.764367816091954
+            },
+            "MOVIE3": {
+              "by_rank": {
+                "5": 27,
+                "10": 43,
+                "20": 44,
+                "30": 25,
+                "50": 15,
+                "100": 12,
+                "300": 5,
+                "600": 1,
+                "1000": 2
+              },
+              "median_rank": 20.0,
+              "modal_rank": 20,
+              "fraction_rank_5_to_30": 0.7988505747126436
+            },
+            "MOVIE4": {
+              "by_rank": {
+                "5": 16,
+                "10": 49,
+                "20": 37,
+                "30": 28,
+                "50": 28,
+                "100": 8,
+                "300": 5,
+                "600": 2,
+                "1000": 1
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.7471264367816092
+            }
+          },
+          "overall_fraction_rank_5_to_30": 0.7456896551724138,
+          "consistency_across_held_out_runs": {
+            "fraction_participants_same_rank_all_four": 0.040229885057471264,
+            "fraction_participants_rank_5_to_30_all_four": 0.46551724137931033,
+            "mean_pairwise_fraction_identical_rank": 0.28160919540229884
+          },
+          "frozen_report": {
+            "n_selections": 696,
+            "by_rank": {
+              "5": 85,
+              "10": 189,
+              "20": 144,
+              "30": 101,
+              "50": 80,
+              "100": 47,
+              "300": 29,
+              "600": 13,
+              "1000": 8
+            },
+            "by_alpha": {
+              "1": 117,
+              "10": 15,
+              "100": 62,
+              "1000": 191,
+              "10000": 127,
+              "100000": 30,
+              "1e+06": 150,
+              "1e+07": 4
+            },
+            "boundary_diagnostics": {
+              "fraction_at_smallest_rank": 0.1221264367816092,
+              "fraction_at_largest_rank": 0.011494252873563218,
+              "fraction_at_smallest_alpha": 0.16810344827586207,
+              "fraction_at_largest_alpha": 0.005747126436781609,
+              "interpretation": "a large fraction at an extreme of either grid would indicate the grid was too narrow for these unit-variance designs"
+            }
+          }
+        },
+        "upstream": {
+          "per_held_out_movie": {
+            "MOVIE1": {
+              "by_rank": {
+                "5": 8,
+                "10": 28,
+                "20": 34,
+                "30": 25,
+                "50": 22,
+                "100": 33,
+                "300": 11,
+                "600": 7,
+                "1000": 6
+              },
+              "median_rank": 30.0,
+              "modal_rank": 20,
+              "fraction_rank_5_to_30": 0.5459770114942529
+            },
+            "MOVIE2": {
+              "by_rank": {
+                "5": 15,
+                "10": 45,
+                "20": 23,
+                "30": 27,
+                "50": 12,
+                "100": 27,
+                "300": 9,
+                "600": 8,
+                "1000": 8
+              },
+              "median_rank": 30.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.632183908045977
+            },
+            "MOVIE3": {
+              "by_rank": {
+                "5": 18,
+                "10": 36,
+                "20": 25,
+                "30": 27,
+                "50": 25,
+                "100": 18,
+                "300": 17,
+                "600": 4,
+                "1000": 4
+              },
+              "median_rank": 30.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.6091954022988506
+            },
+            "MOVIE4": {
+              "by_rank": {
+                "5": 20,
+                "10": 23,
+                "20": 39,
+                "30": 33,
+                "50": 22,
+                "100": 17,
+                "300": 9,
+                "600": 9,
+                "1000": 2
+              },
+              "median_rank": 30.0,
+              "modal_rank": 20,
+              "fraction_rank_5_to_30": 0.6609195402298851
+            }
+          },
+          "overall_fraction_rank_5_to_30": 0.6120689655172413,
+          "consistency_across_held_out_runs": {
+            "fraction_participants_same_rank_all_four": 0.034482758620689655,
+            "fraction_participants_rank_5_to_30_all_four": 0.21264367816091953,
+            "mean_pairwise_fraction_identical_rank": 0.2068965517241379
+          },
+          "frozen_report": {
+            "n_selections": 696,
+            "by_rank": {
+              "5": 61,
+              "10": 132,
+              "20": 121,
+              "30": 112,
+              "50": 81,
+              "100": 95,
+              "300": 46,
+              "600": 28,
+              "1000": 20
+            },
+            "by_alpha": {
+              "1": 55,
+              "10": 14,
+              "100": 60,
+              "1000": 163,
+              "10000": 118,
+              "100000": 36,
+              "1e+06": 248,
+              "1e+07": 2
+            },
+            "boundary_diagnostics": {
+              "fraction_at_smallest_rank": 0.08764367816091954,
+              "fraction_at_largest_rank": 0.028735632183908046,
+              "fraction_at_smallest_alpha": 0.07902298850574713,
+              "fraction_at_largest_alpha": 0.0028735632183908046,
+              "interpretation": "a large fraction at an extreme of either grid would indicate the grid was too narrow for these unit-variance designs"
+            }
+          }
+        }
+      }
+    },
+    "corrected": {
+      "own_accuracy": {
+        "tribe": {
+          "family_equal_mean": 0.04441415272643447,
+          "ci95_family_bootstrap": [
+            0.04025492820855269,
+            0.048543522016368204
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.01670988553136841,
+            "q25": 0.028616326642507267,
+            "q50": 0.04490576592648887,
+            "q75": 0.059503742111781624,
+            "q90": 0.06970696119800646
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.02333031742938497,
+          "ci95_family_bootstrap": [
+            0.020947644527212532,
+            0.025690484981451604
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.009596568244058383,
+            "q25": 0.01459988016102495,
+            "q50": 0.022789655554707147,
+            "q75": 0.03172458131645927,
+            "q90": 0.03952485042696531
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.021083835297049495,
+          "ci95_family_bootstrap": [
+            0.017449837502320955,
+            0.024598050677306315
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 79,
+          "family_quantiles": {
+            "q10": -0.0003020103592752837,
+            "q25": 0.010465495892507528,
+            "q50": 0.022985553265125136,
+            "q75": 0.03302933380753649,
+            "q90": 0.04283636934402791
+          }
+        }
+      },
+      "specificity": {
+        "tribe": {
+          "family_equal_mean": 0.04244384187635963,
+          "ci95_family_bootstrap": [
+            0.038056706438097596,
+            0.046907851173089016
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.016845137150183764,
+            "q25": 0.02443222316614837,
+            "q50": 0.04158318376456166,
+            "q75": 0.060426588178216,
+            "q90": 0.0694756996753354
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.023370247470037697,
+          "ci95_family_bootstrap": [
+            0.020711550882437486,
+            0.026044434954609896
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.009369341985760817,
+            "q25": 0.014301541050741952,
+            "q50": 0.021874201933845358,
+            "q75": 0.03260302061727924,
+            "q90": 0.040780380983872364
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.019073594406321927,
+          "ci95_family_bootstrap": [
+            0.014764076194024247,
+            0.02324849834192326
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 76,
+          "family_quantiles": {
+            "q10": -0.002564946277005096,
+            "q25": 0.006605936468166852,
+            "q50": 0.018557084013451325,
+            "q75": 0.032835674031356545,
+            "q90": 0.04278258733239074
+          }
+        },
+        "per_movie_difference": {
+          "MOVIE1": 0.013054700557044866,
+          "MOVIE2": 0.0232386409312221,
+          "MOVIE3": 0.014731619292335964,
+          "MOVIE4": 0.02526941684468477
+        },
+        "decision": {
+          "rule": "PASS when the paired family-bootstrap interval excludes zero and at least three of four held-out runs are positive",
+          "paired_ci_excludes_zero": true,
+          "positive_runs": 4,
+          "n_positive_families": 76
+        }
+      },
+      "all_nonrelative": {
+        "definition": "own correlation minus the mean correlation from every eligible nonrelative decoder in the same outer fold, read from the same fitted predictions",
+        "tribe": {
+          "family_equal_mean": 0.04262520028042467,
+          "ci95_family_bootstrap": [
+            0.038612243446501,
+            0.04670389155269299
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.017822610378538942,
+            "q25": 0.02709508052668884,
+            "q50": 0.043972476231935065,
+            "q75": 0.057519993469500506,
+            "q90": 0.06590643959081484
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.02268974041821862,
+          "ci95_family_bootstrap": [
+            0.020326835130160634,
+            0.02506676628162643
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 87,
+          "family_quantiles": {
+            "q10": 0.009647274053449449,
+            "q25": 0.01345568224652037,
+            "q50": 0.021961453055158155,
+            "q75": 0.03003472910007208,
+            "q90": 0.03837776049748256
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.01993545986220606,
+          "ci95_family_bootstrap": [
+            0.016308399282345235,
+            0.02341712800915574
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 78,
+          "family_quantiles": {
+            "q10": -0.0007743919713396051,
+            "q25": 0.01026539259451784,
+            "q50": 0.021532975062560147,
+            "q75": 0.03163983830320852,
+            "q90": 0.03973032751939211
+          }
+        }
+      },
+      "selection": {
+        "tribe": {
+          "per_held_out_movie": {
+            "MOVIE1": {
+              "by_rank": {
+                "5": 26,
+                "10": 45,
+                "20": 25,
+                "30": 21,
+                "50": 24,
+                "100": 17,
+                "300": 9,
+                "600": 4,
+                "1000": 3
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.6724137931034483
+            },
+            "MOVIE2": {
+              "by_rank": {
+                "5": 16,
+                "10": 52,
+                "20": 38,
+                "30": 27,
+                "50": 13,
+                "100": 10,
+                "300": 10,
+                "600": 6,
+                "1000": 2
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.764367816091954
+            },
+            "MOVIE3": {
+              "by_rank": {
+                "5": 27,
+                "10": 43,
+                "20": 44,
+                "30": 25,
+                "50": 15,
+                "100": 12,
+                "300": 5,
+                "600": 1,
+                "1000": 2
+              },
+              "median_rank": 20.0,
+              "modal_rank": 20,
+              "fraction_rank_5_to_30": 0.7988505747126436
+            },
+            "MOVIE4": {
+              "by_rank": {
+                "5": 16,
+                "10": 49,
+                "20": 37,
+                "30": 28,
+                "50": 28,
+                "100": 8,
+                "300": 5,
+                "600": 2,
+                "1000": 1
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.7471264367816092
+            }
+          },
+          "overall_fraction_rank_5_to_30": 0.7456896551724138,
+          "consistency_across_held_out_runs": {
+            "fraction_participants_same_rank_all_four": 0.040229885057471264,
+            "fraction_participants_rank_5_to_30_all_four": 0.46551724137931033,
+            "mean_pairwise_fraction_identical_rank": 0.28160919540229884
+          },
+          "frozen_report": {
+            "n_selections": 696,
+            "by_rank": {
+              "5": 85,
+              "10": 189,
+              "20": 144,
+              "30": 101,
+              "50": 80,
+              "100": 47,
+              "300": 29,
+              "600": 13,
+              "1000": 8
+            },
+            "by_alpha": {
+              "1": 117,
+              "10": 15,
+              "100": 62,
+              "1000": 191,
+              "10000": 127,
+              "100000": 30,
+              "1e+06": 150,
+              "1e+07": 4
+            },
+            "boundary_diagnostics": {
+              "fraction_at_smallest_rank": 0.1221264367816092,
+              "fraction_at_largest_rank": 0.011494252873563218,
+              "fraction_at_smallest_alpha": 0.16810344827586207,
+              "fraction_at_largest_alpha": 0.005747126436781609,
+              "interpretation": "a large fraction at an extreme of either grid would indicate the grid was too narrow for these unit-variance designs"
+            }
+          }
+        },
+        "upstream": {
+          "per_held_out_movie": {
+            "MOVIE1": {
+              "by_rank": {
+                "5": 15,
+                "10": 53,
+                "20": 21,
+                "30": 21,
+                "50": 23,
+                "100": 21,
+                "300": 8,
+                "600": 8,
+                "1000": 4
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.632183908045977
+            },
+            "MOVIE2": {
+              "by_rank": {
+                "5": 26,
+                "10": 44,
+                "20": 21,
+                "30": 15,
+                "50": 17,
+                "100": 26,
+                "300": 12,
+                "600": 6,
+                "1000": 7
+              },
+              "median_rank": 20.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.6091954022988506
+            },
+            "MOVIE3": {
+              "by_rank": {
+                "5": 16,
+                "10": 44,
+                "20": 26,
+                "30": 27,
+                "50": 20,
+                "100": 19,
+                "300": 16,
+                "600": 4,
+                "1000": 2
+              },
+              "median_rank": 30.0,
+              "modal_rank": 10,
+              "fraction_rank_5_to_30": 0.6494252873563219
+            },
+            "MOVIE4": {
+              "by_rank": {
+                "5": 23,
+                "10": 31,
+                "20": 30,
+                "30": 32,
+                "50": 22,
+                "100": 16,
+                "300": 9,
+                "600": 8,
+                "1000": 3
+              },
+              "median_rank": 30.0,
+              "modal_rank": 30,
+              "fraction_rank_5_to_30": 0.6666666666666666
+            }
+          },
+          "overall_fraction_rank_5_to_30": 0.639367816091954,
+          "consistency_across_held_out_runs": {
+            "fraction_participants_same_rank_all_four": 0.022988505747126436,
+            "fraction_participants_rank_5_to_30_all_four": 0.26436781609195403,
+            "mean_pairwise_fraction_identical_rank": 0.235632183908046
+          },
+          "frozen_report": {
+            "n_selections": 696,
+            "by_rank": {
+              "5": 80,
+              "10": 172,
+              "20": 98,
+              "30": 95,
+              "50": 82,
+              "100": 82,
+              "300": 45,
+              "600": 26,
+              "1000": 16
+            },
+            "by_alpha": {
+              "1": 173,
+              "10": 25,
+              "100": 94,
+              "1000": 179,
+              "10000": 104,
+              "100000": 23,
+              "1e+06": 95,
+              "1e+07": 3
+            },
+            "boundary_diagnostics": {
+              "fraction_at_smallest_rank": 0.11494252873563218,
+              "fraction_at_largest_rank": 0.022988505747126436,
+              "fraction_at_smallest_alpha": 0.24856321839080459,
+              "fraction_at_largest_alpha": 0.004310344827586207,
+              "interpretation": "a large fraction at an extreme of either grid would indicate the grid was too narrow for these unit-variance designs"
+            }
+          }
+        }
+      }
+    }
+  },
+  "change": {
+    "paired_advantage_corrected_minus_original": {
+      "family_equal_mean": -0.0032648746141932966,
+      "ci95_family_bootstrap": [
+        -0.004629678863292759,
+        -0.0019511163132247935
+      ],
+      "p_greater_family_signflip": 1.0,
+      "n_families": 89,
+      "n_subjects": 174,
+      "n_positive_families": 29,
+      "family_quantiles": {
+        "q10": -0.011080893738521846,
+        "q25": -0.006198194309188429,
+        "q50": -0.002339475821517443,
+        "q75": 0.0016027550232612098,
+        "q90": 0.004226611667040015
+      }
+    },
+    "upstream_specificity_corrected_minus_original": {
+      "family_equal_mean": 0.003264874614171353,
+      "ci95_family_bootstrap": [
+        0.0019440332106233113,
+        0.004652562127457879
+      ],
+      "p_greater_family_signflip": 9.999000099990002e-05,
+      "n_families": 89,
+      "n_subjects": 174,
+      "n_positive_families": 60,
+      "family_quantiles": {
+        "q10": -0.004226611667031674,
+        "q25": -0.0016027550232666967,
+        "q50": 0.0023394758186122667,
+        "q75": 0.006198194309181729,
+        "q90": 0.011080893734601383
+      }
+    },
+    "tribe_specificity_corrected_minus_original": {
+      "family_equal_mean": -2.1943950465446284e-14,
+      "ci95_family_bootstrap": [
+        -3.0426255651452086e-13,
+        2.588035147345839e-13
+      ],
+      "p_greater_family_signflip": 0.5603439656034397,
+      "n_families": 89,
+      "n_subjects": 174,
+      "n_positive_families": 43,
+      "family_quantiles": {
+        "q10": -3.1835801356239196e-13,
+        "q25": -3.4564798939706876e-14,
+        "q50": -5.0337338464157e-15,
+        "q75": 4.074778708895721e-14,
+        "q90": 3.557293565617515e-13
+      }
+    },
+    "upstream_own_accuracy_corrected_minus_original": {
+      "family_equal_mean": 0.0027996102327065863,
+      "ci95_family_bootstrap": [
+        0.001738330292468295,
+        0.0039041750291861463
+      ],
+      "p_greater_family_signflip": 9.999000099990002e-05,
+      "n_families": 89,
+      "n_subjects": 174,
+      "n_positive_families": 66,
+      "family_quantiles": {
+        "q10": -0.0038807861526421994,
+        "q25": -4.864208936475323e-05,
+        "q50": 0.002867406435093093,
+        "q75": 0.00503234565344042,
+        "q90": 0.008587935401295651
+      }
+    },
+    "retained_fraction_of_paired_advantage": {
+      "point": 0.8538451936345819,
+      "ci95_family_bootstrap": [
+        0.7799951731335714,
+        0.9130015865270908
+      ]
+    }
+  },
+  "runs": {
+    "baseline": "baseline run without per-clip centring",
+    "corrected": "corrected run with per-clip centring"
+  },
+  "timing_seconds": {
+    "baseline_run": 4301.958854483906,
+    "corrected_run": 4321.933255271055,
+    "total": 8624.840787887573
+  },
+  "provenance": {
+    "bundle": "restricted HCP feature and target bundle (not distributed)",
+    "bundle_json_sha256": "ad16f9cb79c5094e94b50336b0ef241405168f97cabd0fd80c6da3901b067bb2",
+    "frozen_source_sha256": "4e774ed372c6bdcc590e492b789a8ee9ba42362e6eea08182952f927dccb1f75",
+    "clip_table_sha256": "873565ab2f084bff9299f7e0eddaa66ea6f97f44ded059ed6a97ddf98393b4c9",
+    "module_sha256": {
+      "sensitivity.py": "d3b0c2bf1e94fe4411294e52adc1ea41cae429ca9aa33004886458bb9191f096",
+      "residual_definition.py": "50612ba37b6629ca0f9f7b55c80deb881acefc156308c6dad59294c9d74437d8",
+      "reanalysis.py": "1eb37d38c095225b7246137cdb5ca0188bebde1a0b1c6d840adf634a1284bc3b",
+      "metrics.py": "be9daced2df89e6c2e53ba9508e09b66812e59c9526e6885ff96eb7172778ef5"
+    },
+    "driver_sha256": "b960274731e41df379096e029171bb46cf00741ef37137fd9a4fd7926e2b60b4"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.0",
+    "platform": "macOS x86_64",
+    "threads": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "VECLIB_MAXIMUM_THREADS": null
+    }
+  },
+  "all_receipts_pass": true
+}

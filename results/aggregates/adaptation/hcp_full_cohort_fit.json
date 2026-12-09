@@ -1,0 +1,49 @@
+{
+ "analysis": "full-cohort HCP fit",
+ "aggregate_only": true,
+ "participants": 174,
+ "shared_readout_penalties": {
+  "1": 100000.0,
+  "2": 100000.0,
+  "3": 100000.0,
+  "4": 100000.0,
+  "5": 100000.0
+ },
+ "penalty_counts": {
+  "all_174": {
+   "1e+05": 1,
+   "1e+06": 100,
+   "1e+07": 50,
+   "1e+08": 4,
+   "1e+10": 19
+  },
+  "confirmation_30": {
+   "1e+06": 16,
+   "1e+07": 10,
+   "1e+08": 1,
+   "1e+10": 3
+  },
+  "reserve_17": {
+   "1e+06": 11,
+   "1e+07": 6
+  },
+  "eligible_47": {
+   "1e+06": 27,
+   "1e+07": 16,
+   "1e+08": 1,
+   "1e+10": 3
+  }
+ },
+ "at_grid_edge": {
+  "all_174": 19,
+  "reserve_17": 0
+ },
+ "reproduction": {
+  "S_folds_2_to_5_max_abs_diff": 0.0,
+  "confirmation_30_penalties": 30,
+  "confirmation_30_preds_max_abs_diff": 0.0,
+  "bridge_30_penalties": 30
+ },
+ "seconds": 1781.8,
+ "fit_record_sha256": "07a949c0fc9eef0b1a9a4a86908e7c4be28ef9c9bbf3639ded4961df41cc0de7"
+}

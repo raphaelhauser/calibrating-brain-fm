@@ -1,0 +1,168 @@
+{
+  "cohort": 79,
+  "rows": 4727,
+  "parcels": 1000,
+  "arm": "spacetop_responses_regressed",
+  "pca": {
+    "implementation": "sklearn.utils.extmath.randomized_svd",
+    "n_iter": 7,
+    "flip_sign": true,
+    "ddof": 1,
+    "seeds": {
+      "tribe": {
+        "ses-01": 0,
+        "ses-02": 7919,
+        "ses-03": 15838,
+        "ses-04": 23757
+      },
+      "upstream": {
+        "ses-01": 1009,
+        "ses-02": 8928,
+        "ses-03": 16847,
+        "ses-04": 24766
+      }
+    }
+  },
+  "gate2": {
+    "tribe": {
+      "mean": 0.03501088676926508,
+      "ci95": [
+        0.03125615146466987,
+        0.038822453297249586
+      ],
+      "positive": 79
+    },
+    "upstream": {
+      "mean": 0.013211816289326878,
+      "ci95": [
+        0.011426144142013334,
+        0.015004721887702018
+      ],
+      "positive": 72
+    }
+  },
+  "gate2_decision": "PASS",
+  "gate3_primary_cyclic": {
+    "mean": 0.021799070479938207,
+    "ci95": [
+      0.018482328273079895,
+      0.025060923108205093
+    ],
+    "signflip_p": 9.999000099990002e-05,
+    "signflip_exceedances": 0,
+    "draws": 10000,
+    "positive_participants": 75,
+    "per_rotation": {
+      "ses-01": 0.017803732254725427,
+      "ses-02": 0.025549507459407712,
+      "ses-03": 0.02192163950920735,
+      "ses-04": 0.021921402696412334
+    },
+    "positive_rotations": 4
+  },
+  "gate3_confirmation_all_nonrelative": {
+    "mean": 0.02076638131809158,
+    "ci95": [
+      0.01763842101683844,
+      0.023988336061451242
+    ],
+    "signflip_p": 9.999000099990002e-05,
+    "signflip_exceedances": 0,
+    "draws": 10000,
+    "positive_participants": 72,
+    "per_rotation": {
+      "ses-01": 0.017177097891707273,
+      "ses-02": 0.023576953950783047,
+      "ses-03": 0.02175289411097605,
+      "ses-04": 0.020558579318899966
+    },
+    "positive_rotations": 4
+  },
+  "gate3_decision": "PASS",
+  "selection": {
+    "tribe": {
+      "rank_counts": {
+        "5": 35,
+        "10": 68,
+        "20": 89,
+        "30": 47,
+        "50": 36,
+        "100": 19,
+        "300": 14,
+        "600": 3,
+        "1000": 5
+      },
+      "alpha_counts": {
+        "1e0": 27,
+        "1e1": 5,
+        "1e2": 12,
+        "1e3": 67,
+        "1e4": 56,
+        "1e5": 10,
+        "1e6": 1,
+        "1e7": 138
+      },
+      "fraction_at_smallest_rank": 0.11075949367088607,
+      "fraction_at_largest_rank": 0.015822784810126583
+    },
+    "upstream": {
+      "rank_counts": {
+        "5": 38,
+        "10": 41,
+        "20": 50,
+        "30": 39,
+        "50": 58,
+        "100": 43,
+        "300": 23,
+        "600": 18,
+        "1000": 6
+      },
+      "alpha_counts": {
+        "1e0": 11,
+        "1e1": 8,
+        "1e2": 7,
+        "1e3": 53,
+        "1e4": 49,
+        "1e5": 18,
+        "1e6": 2,
+        "1e7": 168
+      },
+      "fraction_at_smallest_rank": 0.12025316455696203,
+      "fraction_at_largest_rank": 0.0189873417721519
+    }
+  },
+  "comparators": {
+    "cyclic": "prediction of the first cyclic partner inside the outer fold",
+    "all_nonrelative": "mean over the other members of the outer fold of the parcel-averaged correlation between that member's prediction and this participant's residual, matching HCP's sensitivity.score_basis; NOT the correlation of the mean prediction, which an earlier version of this script computed",
+    "matrix_diagonal_drift_vs_scalar_path": 2.7755575615628914e-17
+  },
+  "hcp_reference": {
+    "source": "HCP specificity baseline without per-clip centring (not redistributed)",
+    "cyclic": {
+      "mean": 0.02233846902051522,
+      "ci95": [
+        0.018325806083965203,
+        0.02645951852992311
+      ],
+      "positive_families": 80,
+      "n_families": 89
+    },
+    "all_nonrelative": {
+      "mean": 0.022680766951799512,
+      "ci95": [
+        0.019229110182663597,
+        0.026018593802784762
+      ],
+      "positive_families": 83
+    }
+  },
+  "participant_level_withheld": {
+    "fields": [
+      "per_participant_per_rotation",
+      "subjects"
+    ],
+    "reason": "participant-level values stay on the data host",
+    "host_file": "participant-level file on the data host (not distributed)",
+    "host_file_sha256": "edf5181aba8676f640b9dfcd73a032ce349b8cb308475e00b26e32fee14cbe74"
+  }
+}

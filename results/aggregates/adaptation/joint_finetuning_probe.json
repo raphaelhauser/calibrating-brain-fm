@@ -1,0 +1,12 @@
+{
+ "aggregate_only": true,
+ "receipt5_cpu_checks": "6/6 passed",
+ "receipt5_joint_vs_single_participant_max_abs_parameter_difference": 0.0,
+ "receipt5_subject_dropout_fraction": 0.0991,
+ "receipt6_probe": {"card": "NVIDIA A100-PCIE-40GB", "subject_rows": 143, "n_trainable": 510890189, "steps": 40,
+                    "finite": true, "seconds_per_step": 0.1863, "peak_gpu_gb": 10.66, "init_seconds": 21.5,
+                    "predict_seconds": 0.18, "reload_seconds": 0.21, "cross_device_rel_diff": 5.8e-07},
+ "projection": {"steps_per_model": [280, 284], "seconds_per_model_estimate": 55, "models": 90,
+                "gpu_hours_models": 1.4, "gpu_hours_with_staging_and_probe": 1.7, "cap_gpu_hours": 3.0,
+                "within_cap": true}
+}

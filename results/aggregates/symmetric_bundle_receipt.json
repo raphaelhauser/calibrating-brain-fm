@@ -1,0 +1,25 @@
+{
+  "analysis": "separately versioned sealed bundle with symmetric per-clip feature centring",
+  "aggregate_only": true,
+  "operation": "every retained clip block of both feature arrays (TRIBE and upstream) minus its own column mean; clip windows from the feature-assembly receipts, lag 5, blocks consecutive in bundle row order",
+  "receipts": {
+    "source_bundle_json_sha256": "ad16f9cb79c5094e94b50336b0ef241405168f97cabd0fd80c6da3901b067bb2",
+    "rows": {
+      "MOVIE1": 698,
+      "MOVIE2": 720,
+      "MOVIE3": 692,
+      "MOVIE4": 703
+    },
+    "sealed_tribe_block_mean_ratio": 1.0607183523396773e-07,
+    "upstream_block_mean_ratio_before": 0.9482383425096057,
+    "tribe_max_rel_change": 1.0607183523948877e-07,
+    "block_mean_ratio_after": 4.1539218895684187e-16,
+    "reloaded_features_bit_identical": true,
+    "reloaded_responses_bit_identical": true,
+    "folds_and_families_identical": true,
+    "source_bundle_json_unchanged": true,
+    "source_bundle_still_verifies": true,
+    "new_bundle_json_sha256": "84cbb726de03ded9639e5cde6abe4f8a162ad5d30ebb3ec08ea4506faefb88e1",
+    "bundle_version": "v3-symmetric-clip-centred"
+  }
+}

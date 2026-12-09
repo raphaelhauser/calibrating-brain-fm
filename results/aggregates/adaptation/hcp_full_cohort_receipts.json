@@ -1,0 +1,38 @@
+{
+ "analysis": "full-cohort HCP receipts",
+ "aggregate_only": true,
+ "n_participants": 174,
+ "n_family_units": 89,
+ "cross_fold_relatives": 0,
+ "pedigree_matches_family_unit": true,
+ "participants_per_fold": {
+  "1": 36,
+  "2": 35,
+  "3": 35,
+  "4": 33,
+  "5": 35
+ },
+ "family_units_per_fold": {
+  "1": 18,
+  "2": 18,
+  "3": 19,
+  "4": 16,
+  "5": 18
+ },
+ "subset_counts": {
+  "confirmation_30": 30,
+  "confirmation_relatives_30": 30,
+  "previously_examined_60": 60,
+  "previously_examined_relatives_22": 22,
+  "reserve_17": 17,
+  "reserve_relatives_15": 15
+ },
+ "eligible_units": 47,
+ "eligible_unit_participants": 92,
+ "previously_examined_units": 42,
+ "previously_examined_unit_participants": 82,
+ "calibration_targets_verified": 174,
+ "existing_heldout_targets_verified": 62,
+ "heldout_targets_to_build": 112,
+ "cohort_manifest_sha256": "ddd23656a07726e808c3ce9f68db817f494588fbdad91756d1ad17375b85e2a1"
+}

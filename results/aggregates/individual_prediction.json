@@ -1,0 +1,71 @@
+{
+  "description": "Direct held-out-movie prediction of the idiosyncratic response after participant calibration.",
+  "aggregate_only": true,
+  "design": {
+    "n_subjects": 174,
+    "n_families": 89,
+    "outer_family_folds": 5,
+    "held_out_movies": 4,
+    "rank": 50,
+    "ridge_alpha": 10000,
+    "response_lag_seconds": 5,
+    "cortical_space": "Schaefer-1000"
+  },
+  "provenance": {
+    "source_snapshot": "development-freeze-2026-07-25",
+    "source_analysis": "archived participant-level fixed-rank control analysis",
+    "wrong_control": "first deterministic family-safe cyclic permutation within outer test fold",
+    "inference": "10000 family bootstrap draws and 10000 family sign-flip draws"
+  },
+  "per_basis_direct": {
+    "tribe": {
+      "own_minus_wrong_idio": {
+        "family_equal_mean": 0.047764448300981165,
+        "ci95_family_bootstrap": [0.04385333435974967, 0.05156829451493657],
+        "p_greater_family_signflip": 0.00009999000099990002,
+        "n_families": 89,
+        "n_subjects": 174
+      }
+    },
+    "response_pca": {
+      "own_minus_wrong_idio": {
+        "family_equal_mean": 0.08121267067203287,
+        "ci95_family_bootstrap": [0.07642899572716157, 0.0859740085199437],
+        "p_greater_family_signflip": 0.00009999000099990002,
+        "n_families": 89,
+        "n_subjects": 174
+      }
+    },
+    "phase_random_tribe": {
+      "own_minus_wrong_idio": {
+        "family_equal_mean": 0.0008264998822850753,
+        "ci95_family_bootstrap": [-0.002564050087255136, 0.004034249262267942],
+        "p_greater_family_signflip": 0.31886811318868113,
+        "n_families": 89,
+        "n_subjects": 174
+      }
+    },
+    "time_shift_tribe": {
+      "own_minus_wrong_idio": {
+        "family_equal_mean": 0.006309244020647541,
+        "ci95_family_bootstrap": [0.0039068235613236215, 0.008835461285584188],
+        "p_greater_family_signflip": 0.00009999000099990002,
+        "n_families": 89,
+        "n_subjects": 174
+      }
+    }
+  },
+  "paired_contrasts": {
+    "tribe_minus_response_pca": {
+      "family_equal_mean": -0.033448222371051724,
+      "ci95_family_bootstrap": [
+        -0.03685449284544061,
+        -0.030175492957183338
+      ],
+      "p_greater_family_signflip": 1.0,
+      "n_families": 89,
+      "n_subjects": 174,
+      "n_positive_families": 2
+    }
+  }
+}

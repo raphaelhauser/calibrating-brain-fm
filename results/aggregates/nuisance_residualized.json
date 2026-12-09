@@ -1,0 +1,423 @@
+{
+  "analysis": "nuisance-residualized held-out-run estimand",
+  "description": "The frozen development-only estimand recomputed after each participant's raw per-run responses are residualized on the measurable nuisance signals. Untouched and residualized arms are scored in one process so every comparison is paired.",
+  "aggregate_only": true,
+  "prespecification": "nuisance-control prespecification (fixed before scoring)",
+  "physiological_scope": "No cardiac or respiratory recording exists for the HCP 7T movie runs. The CSF and white-matter means are proxies, not physiological measurements, so this analysis cannot establish complete physiological control.",
+  "design": {
+    "n_subjects": 174,
+    "n_families": 89,
+    "outer_family_folds": 5,
+    "held_out_movies": 4,
+    "rank_grid": [
+      5,
+      10,
+      20,
+      30,
+      50,
+      100,
+      300,
+      600,
+      1000
+    ],
+    "alpha_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0
+    ],
+    "identical_grids_for_both_representations": true,
+    "response_lag_seconds": 5,
+    "cortical_space": "Schaefer-1000",
+    "nuisance_channels": [
+      "motion_00",
+      "motion_01",
+      "motion_02",
+      "motion_03",
+      "motion_04",
+      "motion_05",
+      "motion_06",
+      "motion_07",
+      "motion_08",
+      "motion_09",
+      "motion_10",
+      "motion_11",
+      "relative_rms",
+      "csf",
+      "wm"
+    ],
+    "design_groups": [
+      "full"
+    ],
+    "primary_endpoint": "all_nonrelative",
+    "retention_boundary": 0.5,
+    "scoring_workers": 5,
+    "residualization": "least squares on the participant's own run, applied to raw responses before standardization; reads no fold label, no other participant, no feature array, and no outcome"
+  },
+  "alignment_receipt": {
+    "MOVIE1": {
+      "bundle_frames": 698,
+      "clip_table_frames": 698
+    },
+    "MOVIE2": {
+      "bundle_frames": 720,
+      "clip_table_frames": 720
+    },
+    "MOVIE3": {
+      "bundle_frames": 692,
+      "clip_table_frames": 692
+    },
+    "MOVIE4": {
+      "bundle_frames": 703,
+      "clip_table_frames": 703
+    }
+  },
+  "frozen_receipt": {
+    "expected": {
+      "all_nonrelative": 0.022680766951799512,
+      "legacy_cyclic": 0.02233846902051522
+    },
+    "observed": {
+      "all_nonrelative": 0.022680766951799738,
+      "legacy_cyclic": 0.022338469020515356
+    },
+    "max_absolute_deviation": 2.255140518769849e-16,
+    "tolerance": 1e-06,
+    "passed": true
+  },
+  "frozen": {
+    "all_nonrelative": {
+      "tribe": {
+        "family_equal_mean": 0.042625200280420536,
+        "ci95_family_bootstrap": [
+          0.03859314937430701,
+          0.046591981035710404
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 88,
+        "family_quantiles": {
+          "q10": 0.017822610379069237,
+          "q25": 0.027095080527052826,
+          "q50": 0.043972476231925406,
+          "q75": 0.05751999346943366,
+          "q90": 0.0659064395907508
+        }
+      },
+      "upstream": {
+        "family_equal_mean": 0.01994443332862079,
+        "ci95_family_bootstrap": [
+          0.017824268300693228,
+          0.02206325278353979
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 87,
+        "family_quantiles": {
+          "q10": 0.006869410516983866,
+          "q25": 0.013303076050860677,
+          "q50": 0.01859993442709172,
+          "q75": 0.02688360098550415,
+          "q90": 0.03422380028995485
+        }
+      },
+      "tribe_minus_upstream": {
+        "family_equal_mean": 0.022680766951799738,
+        "ci95_family_bootstrap": [
+          0.019329412424807856,
+          0.026013116029189008
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 83,
+        "family_quantiles": {
+          "q10": 0.002626907876729221,
+          "q25": 0.010157014217559122,
+          "q50": 0.022959237192051545,
+          "q75": 0.03471548536533718,
+          "q90": 0.04454615776415443
+        }
+      },
+      "per_movie_difference": {
+        "MOVIE1": 0.018965806363038882,
+        "MOVIE2": 0.02516859015234138,
+        "MOVIE3": 0.02100695486585856,
+        "MOVIE4": 0.02558171642596013
+      }
+    },
+    "legacy_cyclic": {
+      "tribe": {
+        "family_equal_mean": 0.04244384187638162,
+        "ci95_family_bootstrap": [
+          0.03805670643813857,
+          0.04690785117302817
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 87,
+        "family_quantiles": {
+          "q10": 0.0168451371508955,
+          "q25": 0.0244322231661472,
+          "q50": 0.04158318376454634,
+          "q75": 0.060426588178189494,
+          "q90": 0.06947569967534636
+        }
+      },
+      "upstream": {
+        "family_equal_mean": 0.020105372855866256,
+        "ci95_family_bootstrap": [
+          0.017627032814495982,
+          0.02258903438813163
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 85,
+        "family_quantiles": {
+          "q10": 0.005472968265034592,
+          "q25": 0.011136030009601072,
+          "q50": 0.01958550203304968,
+          "q75": 0.02876103381652506,
+          "q90": 0.03616519730018782
+        }
+      },
+      "tribe_minus_upstream": {
+        "family_equal_mean": 0.022338469020515356,
+        "ci95_family_bootstrap": [
+          0.01832580608396547,
+          0.02645951852992309
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 80,
+        "family_quantiles": {
+          "q10": 0.000809212807031298,
+          "q25": 0.00834414239044113,
+          "q50": 0.021867412083444202,
+          "q75": 0.03561996555054714,
+          "q90": 0.04357963812425754
+        }
+      },
+      "per_movie_difference": {
+        "MOVIE1": 0.01771414404498787,
+        "MOVIE2": 0.026180496970069345,
+        "MOVIE3": 0.017982991762435546,
+        "MOVIE4": 0.02747624330456867
+      }
+    }
+  },
+  "arms": {
+    "full": {
+      "design_columns": {
+        "MOVIE1": 36,
+        "MOVIE2": 35,
+        "MOVIE3": 36,
+        "MOVIE4": 35
+      },
+      "all_nonrelative": {
+        "tribe": {
+          "family_equal_mean": 0.04078585302414492,
+          "ci95_family_bootstrap": [
+            0.037688463695838295,
+            0.04388430004721386
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 89,
+          "family_quantiles": {
+            "q10": 0.020256866817459758,
+            "q25": 0.02987252226774098,
+            "q50": 0.04287668218060156,
+            "q75": 0.050872330891275616,
+            "q90": 0.05779292572640268
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.020625185089766535,
+          "ci95_family_bootstrap": [
+            0.018879942750485528,
+            0.022333984223902845
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 89,
+          "family_quantiles": {
+            "q10": 0.009299612524034976,
+            "q25": 0.015770716675523114,
+            "q50": 0.02017429558384845,
+            "q75": 0.02632142044816008,
+            "q90": 0.03255623726734475
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.020160667934378387,
+          "ci95_family_bootstrap": [
+            0.017724962216860735,
+            0.02266515974962151
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 86,
+          "family_quantiles": {
+            "q10": 0.0046526286604079755,
+            "q25": 0.01039663200277488,
+            "q50": 0.02025397021835424,
+            "q75": 0.029694307300242497,
+            "q90": 0.03562194955505566
+          }
+        },
+        "per_movie_difference": {
+          "MOVIE1": 0.017830133340080812,
+          "MOVIE2": 0.02128778928437036,
+          "MOVIE3": 0.020243972979725015,
+          "MOVIE4": 0.021280776133337353
+        },
+        "paired_change": {
+          "family_equal_mean": -0.0025200990174213526,
+          "ci95_family_bootstrap": [
+            -0.004633499803828792,
+            -0.0003515784552525047
+          ],
+          "p_greater_family_signflip": 0.9874012598740126,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 32,
+          "family_quantiles": {
+            "q10": -0.013516445027516933,
+            "q25": -0.0084189637274712,
+            "q50": -0.003248827762187448,
+            "q75": 0.002850603353223318,
+            "q90": 0.009146151170384477
+          }
+        },
+        "retention": {
+          "ratio": 0.8888882804193983,
+          "ci95_family_bootstrap": [
+            0.8120665501316516,
+            0.9825758651085863
+          ],
+          "n_families": 89,
+          "stable": true,
+          "denominator_ci95": [
+            0.019329412424807856,
+            0.026013116029189008
+          ],
+          "dropped_draw_fraction": 0.0
+        },
+        "positive_runs": 4,
+        "decision": "SURVIVES",
+        "decision_reason": "retention lower bound 0.812 at or above 0.5"
+      },
+      "legacy_cyclic": {
+        "tribe": {
+          "family_equal_mean": 0.04066564660819925,
+          "ci95_family_bootstrap": [
+            0.03719881507287497,
+            0.04409860337821038
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 89,
+          "family_quantiles": {
+            "q10": 0.017755217372799736,
+            "q25": 0.02930320935855762,
+            "q50": 0.043204949251805805,
+            "q75": 0.05202351833175972,
+            "q90": 0.05983597981148289
+          }
+        },
+        "upstream": {
+          "family_equal_mean": 0.020993206531370667,
+          "ci95_family_bootstrap": [
+            0.01900641240142763,
+            0.022961765668795722
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 88,
+          "family_quantiles": {
+            "q10": 0.008397445319589244,
+            "q25": 0.013963515202855251,
+            "q50": 0.02167019748065267,
+            "q75": 0.02819653353137102,
+            "q90": 0.03314155640850311
+          }
+        },
+        "tribe_minus_upstream": {
+          "family_equal_mean": 0.019672440076828585,
+          "ci95_family_bootstrap": [
+            0.016840295131727526,
+            0.022517343332569703
+          ],
+          "p_greater_family_signflip": 9.999000099990002e-05,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 83,
+          "family_quantiles": {
+            "q10": 0.002620327711951152,
+            "q25": 0.009130256376685648,
+            "q50": 0.020645738223314624,
+            "q75": 0.029053669988064204,
+            "q90": 0.03680621709628953
+          }
+        },
+        "per_movie_difference": {
+          "MOVIE1": 0.017321114733675806,
+          "MOVIE2": 0.021889798440315293,
+          "MOVIE3": 0.017861345192931463,
+          "MOVIE4": 0.02161750194039176
+        },
+        "paired_change": {
+          "family_equal_mean": -0.002666028943686775,
+          "ci95_family_bootstrap": [
+            -0.005445303960743737,
+            3.0154419874171364e-05
+          ],
+          "p_greater_family_signflip": 0.97000299970003,
+          "n_families": 89,
+          "n_subjects": 174,
+          "n_positive_families": 40,
+          "family_quantiles": {
+            "q10": -0.018710334255285573,
+            "q25": -0.008750400740947566,
+            "q50": -0.0020746690918725962,
+            "q75": 0.005169688656960782,
+            "q90": 0.013470211470220891
+          }
+        },
+        "retention": {
+          "ratio": 0.8806530142581246,
+          "ci95_family_bootstrap": [
+            0.7801609437984832,
+            1.0015551877446167
+          ],
+          "n_families": 89,
+          "stable": true,
+          "denominator_ci95": [
+            0.01832580608396547,
+            0.02645951852992309
+          ],
+          "dropped_draw_fraction": 0.0
+        },
+        "positive_runs": 4,
+        "decision": "SURVIVES",
+        "decision_reason": "retention lower bound 0.780 at or above 0.5"
+      }
+    }
+  },
+  "primary_decision": "SURVIVES"
+}

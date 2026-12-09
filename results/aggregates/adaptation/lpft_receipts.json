@@ -1,0 +1,46 @@
+{
+ "written_utc": "2026-10-10T18:11:12+00:00",
+ "dry_run": false,
+ "cells": 120,
+ "cells_expected": 120,
+ "missing_cells": 0,
+ "unexpected_cells": 0,
+ "cells_with_problems": 0,
+ "problem_kinds": [],
+ "files_not_matching_record": 0,
+ "single_provenance": true,
+ "E0d_max_rel": 6.536022328441847e-07,
+ "E0d_all_within": true,
+ "tolerance": 0.0001,
+ "receipt6": {
+  "trajectories": 705,
+  "steps": 18531,
+  "caps": {
+   "trajectories": 840,
+   "steps": 26880
+  },
+  "work_charged_and_executed": {
+   "charged_trajectories": 705,
+   "charged_steps": 18531,
+   "executed_trajectories": 705,
+   "executed_steps": 18531,
+   "caps": {
+    "trajectories": 840,
+    "steps": 26880
+   },
+   "completed_cells": 120,
+   "retries": {
+    "charged_trajectories": 0,
+    "charged_steps": 0
+   },
+   "cells_charged_not_completed": 0
+  }
+ },
+ "ledger": {
+  "spent_hours": 0.7488888888888889,
+  "sacct_hours": 0.7416666666666667,
+  "ledger_hours_plus_30s": 0.7488888888888889,
+  "final": true
+ },
+ "all_pass": true
+}

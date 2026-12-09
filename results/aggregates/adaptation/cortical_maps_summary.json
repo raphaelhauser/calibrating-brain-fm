@@ -1,0 +1,196 @@
+{
+ "analysis": "cortical maps: descriptive group-mean vertex maps, no test",
+ "aggregate_only": true,
+ "receipts": {
+  "hcp": {
+   "inputs": true,
+   "code": {
+    "confirmation_code_equals_published": true,
+    "spatial_map_equals_5657185": true,
+    "cha_equals_map_fit_record": true
+   },
+   "group_n_by_fold": {
+    "2": 139,
+    "3": 139,
+    "4": 141,
+    "5": 139
+   },
+   "relatives_inside_any_G": 0,
+   "n": 30,
+   "rescoring_max_abs_difference": 0.0,
+   "published_level_abs_difference": {
+    "shared": 2.7755575615628914e-17,
+    "frozen": 0.0,
+    "isc": 2.7755575615628914e-17
+   },
+   "pass": true
+  },
+  "spacetop": {
+   "inputs": true,
+   "code": {
+    "core.py": true,
+    "design.py": true,
+    "store.py": true
+   },
+   "group_n_by_fold": {
+    "0": 63,
+    "1": 63,
+    "2": 63,
+    "3": 63,
+    "4": 64
+   },
+   "group_n_equals_fit_record": true,
+   "folds_index_mod_5": true,
+   "test_rows": 1820,
+   "group_sizes_63_64": true,
+   "n": 79,
+   "rescoring_max_abs_difference": 0.0,
+   "published_level_abs_difference": {
+    "shared": 1.3877787807814457e-17,
+    "frozen": 2.7755575615628914e-17,
+    "isc": 0.0
+   },
+   "pass": true
+  },
+  "mask": {
+   "hcp_file_sha256": "63214fbc8a70cb02cc50935c9472d2c19b84c95a447b137642c73820165b167f",
+   "spacetop_file_sha256": "63214fbc8a70cb02cc50935c9472d2c19b84c95a447b137642c73820165b167f",
+   "equal": true,
+   "size": 20484,
+   "true": 18954,
+   "left_right": [
+    9464,
+    9490
+   ],
+   "hcp_file_equals_frozen_hash": true,
+   "pass": true
+  },
+  "shapes": true,
+  "tolerance_note": "receipts compare float64 values before the float32 export",
+  "pass": true
+ },
+ "n_averaged": {
+  "hcp": 30,
+  "spacetop": 79
+ },
+ "maps_npz_sha256": "dfb4f7480ffae9a375545016c4ee0429a91a4de89649f19034806278d0e8fb08",
+ "summaries": {
+  "hcp": {
+   "frozen": {
+    "vertex_mean": 0.11377845460295764,
+    "quantiles": {
+     "q05": 0.01482274148811411,
+     "q25": 0.04511791125790087,
+     "q50": 0.08103409888940794,
+     "q75": 0.15912614227829935,
+     "q95": 0.3218447548252397
+    }
+   },
+   "shared": {
+    "vertex_mean": 0.10587445436508491,
+    "quantiles": {
+     "q05": 0.010636943946781885,
+     "q25": 0.0382083853713955,
+     "q50": 0.07229229187912482,
+     "q75": 0.14909609039595345,
+     "q95": 0.3132525353454184
+    }
+   },
+   "gain": {
+    "vertex_mean": 0.007904000237872738,
+    "quantiles": {
+     "q05": -0.0007372311198738618,
+     "q25": 0.0035729444010780455,
+     "q50": 0.0068215455683086745,
+     "q75": 0.010804236337301761,
+     "q95": 0.020457270282645768
+    }
+   },
+   "isc": {
+    "vertex_mean": 0.20441898497861954,
+    "quantiles": {
+     "q05": 0.031253328293035475,
+     "q25": 0.09333600204380171,
+     "q50": 0.18252185485157618,
+     "q75": 0.2868326749790688,
+     "q95": 0.46293925088368004
+    }
+   },
+   "gain_positive": {
+    "vertex_mean": 0.6951936266751082,
+    "quantiles": {
+     "q05": 0.4666666666666667,
+     "q25": 0.6,
+     "q50": 0.7,
+     "q75": 0.8,
+     "q95": 0.9333333333333333
+    }
+   },
+   "fraction_of_vertices_gain_above_zero": 0.9343146565368787,
+   "corr_gain_isc": 0.24009849761045604,
+   "corr_frozen_isc": 0.9333412419323937
+  },
+  "spacetop": {
+   "frozen": {
+    "vertex_mean": 0.08208596284570262,
+    "quantiles": {
+     "q05": 0.015918917708482395,
+     "q25": 0.03652093024082818,
+     "q50": 0.06417356010062455,
+     "q75": 0.10485929276626052,
+     "q95": 0.22899250343549063
+    }
+   },
+   "shared": {
+    "vertex_mean": 0.07597999537216957,
+    "quantiles": {
+     "q05": 0.01254312117095319,
+     "q25": 0.031593254333832324,
+     "q50": 0.05805217783608384,
+     "q75": 0.09752746406411925,
+     "q95": 0.22087133231740394
+    }
+   },
+   "gain": {
+    "vertex_mean": 0.006105967473533043,
+    "quantiles": {
+     "q05": -0.000579089145019486,
+     "q25": 0.002416748151573163,
+     "q50": 0.005290240099341835,
+     "q75": 0.008963061394113387,
+     "q95": 0.015821452944747533
+    }
+   },
+   "isc": {
+    "vertex_mean": 0.139942246642062,
+    "quantiles": {
+     "q05": 0.021543088003219704,
+     "q25": 0.058597567388139246,
+     "q50": 0.11054865612481662,
+     "q75": 0.19310922191546176,
+     "q95": 0.3635053952850502
+    }
+   },
+   "gain_positive": {
+    "vertex_mean": 0.6503800673983515,
+    "quantiles": {
+     "q05": 0.4810126582278481,
+     "q25": 0.569620253164557,
+     "q50": 0.6329113924050633,
+     "q75": 0.7215189873417721,
+     "q95": 0.8987341772151899
+    }
+   },
+   "fraction_of_vertices_gain_above_zero": 0.9232352010129788,
+   "corr_gain_isc": 0.3325210799843318,
+   "corr_frozen_isc": 0.9554980115260823
+  },
+  "across_cohorts": {
+   "corr_gain": 0.48589332935645646,
+   "corr_isc": 0.9400258656613906
+  }
+ },
+ "seconds": 247.9,
+ "peak_rss_gb": 7.63,
+ "written_utc": "2026-10-24T09:54:16+00:00"
+}

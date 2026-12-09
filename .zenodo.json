@@ -1,0 +1,12 @@
+{
+  "title": "Code and aggregate results for: Calibrating a brain foundation model to individual viewers",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Analysis code, reference method implementations and participant-free aggregate results for the manuscript \"Calibrating a brain foundation model to individual viewers\". The code is licensed under the MIT License. The aggregate results in results/aggregates/ are licensed under CC BY 4.0. No participant-level data are included.",
+  "creators": [
+    {"name": "Hauser, Raphael"},
+    {"name": "Kavak, Emre"},
+    {"name": "Lee, Young-Eun"},
+    {"name": "Saggar, Manish"}
+  ]
+}

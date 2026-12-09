@@ -1,0 +1,282 @@
+{
+ "analysis": "fine-tuning confirmation in Spacetop",
+ "aggregate_only": true,
+ "description": "a prespecified new contrast in a previously analysed external cohort",
+ "n_scored": 79,
+ "winner": "lora8@3e-03",
+ "metric": "mean over the five test runs of the per-run mean vertex r, regressed",
+ "inference": {
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261101,
+  "signflip_seed": 20261102,
+  "resampling_unit": "participant",
+  "conditioning": "these 19 test clips and the fitted population readouts"
+ },
+ "primary": {
+  "contrast": "primary policy minus frozen at 2,907 s",
+  "mean": -0.0013421941849811672,
+  "ci95_participant_bootstrap": [
+   -0.0025010740725418764,
+   -0.00034891998588139366
+  ],
+  "p_two_sided_signflip": 0.014098590140985901,
+  "n": 79,
+  "n_positive": 23,
+  "sd": 0.005003325914413436,
+  "quartiles": [
+   -0.0014507428404318332,
+   -0.00012133795913780998,
+   0.00018601251315715495
+  ]
+ },
+ "co_outcome_step0": {
+  "2907": {
+   "t_star_zero_fraction": 0.13924050632911392,
+   "t_star_zero": 11,
+   "t_star_distribution": {
+    "0": 11,
+    "1": 8,
+    "2": 5,
+    "4": 16,
+    "8": 12,
+    "16": 20,
+    "32": 2,
+    "64": 5
+   }
+  },
+  "1418": {
+   "t_star_zero_fraction": 0.10126582278481013,
+   "t_star_zero": 8,
+   "t_star_distribution": {
+    "0": 8,
+    "1": 5,
+    "2": 11,
+    "4": 31,
+    "8": 15,
+    "16": 7,
+    "64": 2
+   }
+  }
+ },
+ "secondary_descriptive": {
+  "forced_minus_frozen_2907": {
+   "mean": -0.0013005209700967212,
+   "ci95_participant_bootstrap": [
+    -0.0024632547319871825,
+    -0.00030595276235028166
+   ],
+   "p_two_sided_signflip": 0.0184981501849815,
+   "n": 79,
+   "n_positive": 30,
+   "sd": 0.005023626965323451,
+   "quartiles": [
+    -0.0014507428404318332,
+    -0.00012133795913780998,
+    0.00031366821997757047
+   ]
+  },
+  "head_minus_frozen_2907": {
+   "mean": -0.000587505908999774,
+   "ci95_participant_bootstrap": [
+    -0.0009184553768672746,
+    -0.00030794303748975845
+   ],
+   "p_two_sided_signflip": 9.999000099990002e-05,
+   "n": 79,
+   "n_positive": 23,
+   "sd": 0.0013989233749478777,
+   "quartiles": [
+    -0.0010075034286395265,
+    -0.00016288325799218573,
+    3.809891438144586e-05
+   ]
+  },
+  "primary_minus_head_2907": {
+   "mean": -0.0007546882759813931,
+   "ci95_participant_bootstrap": [
+    -0.001881207017838124,
+    0.0002003157411881584
+   ],
+   "p_two_sided_signflip": 0.17468253174682533,
+   "n": 79,
+   "n_positive": 43,
+   "sd": 0.004815682190535128,
+   "quartiles": [
+    -0.00041972376305051545,
+    9.762324056625249e-06,
+    0.0005825509866738549
+   ]
+  },
+  "bridge_1418": {
+   "primary_minus_frozen": {
+    "mean": -0.0013011747036853656,
+    "ci95_participant_bootstrap": [
+     -0.0023984996448948408,
+     -0.00037525475006655904
+    ],
+    "p_two_sided_signflip": 0.0051994800519948,
+    "n": 79,
+    "n_positive": 31,
+    "sd": 0.004745548370330657,
+    "quartiles": [
+     -0.0013304273965779462,
+     -8.787295565498843e-07,
+     0.000494173102666827
+    ]
+   },
+   "forced_minus_frozen": {
+    "mean": -0.0012844387861558242,
+    "ci95_participant_bootstrap": [
+     -0.0023791769105358323,
+     -0.0003597108490739866
+    ],
+    "p_two_sided_signflip": 0.0071992800719928,
+    "n": 79,
+    "n_positive": 37,
+    "sd": 0.004750874655708419,
+    "quartiles": [
+     -0.0013304273965779462,
+     -6.143179562842493e-05,
+     0.000494173102666827
+    ]
+   },
+   "head_minus_frozen": {
+    "mean": 2.0705529606264516e-05,
+    "ci95_participant_bootstrap": [
+     -0.0003955619925774517,
+     0.0004538145108350132
+    ],
+    "p_two_sided_signflip": 0.926007399260074,
+    "n": 79,
+    "n_positive": 38,
+    "sd": 0.0019441619354018727,
+    "quartiles": [
+     -0.0004996002509500413,
+     0.0,
+     0.0007176538031536568
+    ]
+   }
+  },
+  "per_session_2907": {
+   "ses-03": {
+    "primary": {
+     "mean": -0.0013734794025067356,
+     "ci95_participant_bootstrap": [
+      -0.0024463050813214615,
+      -0.0004343810635437948
+     ],
+     "p_two_sided_signflip": 0.007599240075992401,
+     "n": 79,
+     "n_positive": 27,
+     "sd": 0.004710878592887131,
+     "quartiles": [
+      -0.0016553803563321007,
+      -6.844655920222598e-05,
+      0.00011170377003967558
+     ]
+    },
+    "forced": {
+     "mean": -0.0012738463556268061,
+     "ci95_participant_bootstrap": [
+      -0.0023753506419360013,
+      -0.0003098932519966569
+     ],
+     "p_two_sided_signflip": 0.0163983601639836,
+     "n": 79,
+     "n_positive": 35,
+     "sd": 0.004807699418423218,
+     "quartiles": [
+      -0.0016553803563321007,
+      -0.0001281937255418128,
+      0.00016074663802718298
+     ]
+    },
+    "head": {
+     "mean": -0.00034635041800519485,
+     "ci95_participant_bootstrap": [
+      -0.0006846368819083004,
+      -3.693442148581706e-05
+     ],
+     "p_two_sided_signflip": 0.039696030396960305,
+     "n": 79,
+     "n_positive": 32,
+     "sd": 0.0014783280412664875,
+     "quartiles": [
+      -0.0008101167353353964,
+      0.0,
+      0.0002617919915774078
+     ]
+    }
+   },
+   "ses-04": {
+    "primary": {
+     "mean": -0.0012952663586928163,
+     "ci95_participant_bootstrap": [
+      -0.0027931876521764772,
+      -4.550313000629968e-05
+     ],
+     "p_two_sided_signflip": 0.06819318068193181,
+     "n": 79,
+     "n_positive": 27,
+     "sd": 0.006405981641041072,
+     "quartiles": [
+      -0.0017271554825894209,
+      -2.0462563275772117e-05,
+      0.0005442007330116669
+     ]
+    },
+    "forced": {
+     "mean": -0.0013405328918015948,
+     "ci95_participant_bootstrap": [
+      -0.0028415271858699214,
+      -8.857858740384208e-05
+     ],
+     "p_two_sided_signflip": 0.057894210578942104,
+     "n": 79,
+     "n_positive": 33,
+     "sd": 0.0064135510886490195,
+     "quartiles": [
+      -0.0018597335708391075,
+      -0.00016681890704790814,
+      0.0005442007330116669
+     ]
+    },
+    "head": {
+     "mean": -0.0009492391454916434,
+     "ci95_participant_bootstrap": [
+      -0.0014068146038700507,
+      -0.0005469594100686562
+     ],
+     "p_two_sided_signflip": 9.999000099990002e-05,
+     "n": 79,
+     "n_positive": 19,
+     "sd": 0.001974948725699257,
+     "quartiles": [
+      -0.001628774664024349,
+      -0.0003332036925660503,
+      0.0
+     ]
+    }
+   }
+  },
+  "practical_benchmark": {
+   "interval_inside_pm_0.0020": false,
+   "note": "the replication's threshold, not a validated negligible difference; not a conclusion of equivalence"
+  }
+ },
+ "levels": {
+  "2907": {
+   "frozen": 0.08715877730881147,
+   "primary": 0.08581658312383032,
+   "forced": 0.08585825633871477,
+   "head": 0.0865712713998117
+  },
+  "1418": {
+   "frozen": 0.08208596284570259,
+   "primary": 0.08078478814201724,
+   "forced": 0.08080152405954678,
+   "head": 0.08210666837530887
+  }
+ },
+ "fit_record_sha256_note": "fit record hashes are in ft_confirmation_selection.json"
+}

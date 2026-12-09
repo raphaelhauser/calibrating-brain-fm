@@ -1,0 +1,53 @@
+{
+ "analysis": "shared readout minus zero-shot, descriptive summary of the stored scores",
+ "aggregate_only": true,
+ "n": 30,
+ "shared_minus_zero_shot_m34": {
+  "mean": 0.007788622233324788,
+  "ci95_family_bootstrap": [
+   0.00511299279697809,
+   0.010481759434469922
+  ],
+  "p_two_sided_signflip": 9.999000099990002e-05,
+  "n": 30,
+  "n_positive": 26,
+  "quartiles": [
+   0.004839087041197995,
+   0.00804952483387085,
+   0.0108420558206834
+  ]
+ },
+ "per_run": {
+  "MOVIE3": {
+   "mean": 0.006296908392539984,
+   "ci95_family_bootstrap": [
+    0.002489647424399863,
+    0.010048168394037256
+   ],
+   "p_two_sided_signflip": 0.0021997800219978004,
+   "n": 30,
+   "n_positive": 23,
+   "quartiles": [
+    0.00018796164208363664,
+    0.007009955300880881,
+    0.012359366578731015
+   ]
+  },
+  "MOVIE4": {
+   "mean": 0.009280336074109587,
+   "ci95_family_bootstrap": [
+    0.0054662598415398216,
+    0.013084202935988424
+   ],
+   "p_two_sided_signflip": 0.00029997000299970003,
+   "n": 30,
+   "n_positive": 26,
+   "quartiles": [
+    0.0028118888165707696,
+    0.006602811201729383,
+    0.016018032110984272
+   ]
+  }
+ },
+ "scores_sha256": "a760ace9003f735d194c6a573fc28315b741a0a78debe4f3ea1a4e4d2f72f1fa"
+}

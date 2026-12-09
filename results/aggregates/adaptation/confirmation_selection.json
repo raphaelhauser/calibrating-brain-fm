@@ -1,0 +1,39 @@
+{
+ "counts": {
+  "cohort": 174,
+  "family_units": 89,
+  "previously_evaluated": 60,
+  "family_units_excluded": 42,
+  "excluded_relatives_of_evaluated": 22,
+  "excluded_unknown_family_status": 0,
+  "eligible_family_units": 47,
+  "representatives_dropped_as_related_across_units": 0,
+  "eligible_representatives": 47,
+  "eligible_representatives_with_all_four_runs": 47,
+  "selected_per_outer_fold": {
+   "2": 6,
+   "3": 9,
+   "4": 8,
+   "5": 7
+  },
+  "replacement_list": 17
+ },
+ "checks": {
+  "rest_alignment_outcome_files_name_only_fold_1": true,
+  "rest_alignment_test_participants": 36,
+  "confirmation_participants": 30,
+  "development_participants": 2,
+  "selected_not_previously_evaluated": true,
+  "selected_absent_from_confirmation_targets": true,
+  "selected_absent_from_bridge_records": true,
+  "selected_absent_from_rest_alignment_outcome_files": true,
+  "selected_absent_from_development_records": true,
+  "distinct_family_units": true
+ },
+ "population_training_inclusion": {
+  "in_the_group_reference_of_the_other_four_folds": 30,
+  "rest_alignment_training_participants": 30
+ },
+ "manifest_sha256": "8b23891e4b4f39aa023ca2ac498f920d55572024fe7c09822a7d2e1bf8f5aa54",
+ "stopped": false
+}

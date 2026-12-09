@@ -1,0 +1,42 @@
+{
+ "design": {
+  "rows": 4727,
+  "calibration_rows": 2907,
+  "test_rows": 1820,
+  "calibration_clips": 29,
+  "test_clips": 19,
+  "shared_training_rows": 1611,
+  "shared_validation_rows": 1296,
+  "selected_1418_per_session": {
+   "ses-01": 709,
+   "ses-02": 709
+  },
+  "selected_1418_clips_whole_or_head": 15
+ },
+ "cohort": {
+  "n": 79,
+  "sha256_matches_frozen": true
+ },
+ "manifest_matches_host": true,
+ "manifest_duration_s_rows_differing_unused": 48,
+ "response_code_matches_producer": true,
+ "tools": {
+  "wb_command": true,
+  "fslmaths": true,
+  "atlases": [
+   "fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii",
+   "fs_LR-deformed_to-fsaverage.R.sphere.32k_fs_LR.surf.gii",
+   "fs_LR.L.midthickness_va_avg.32k_fs_LR.shape.gii",
+   "fs_LR.R.midthickness_va_avg.32k_fs_LR.shape.gii",
+   "fsaverage5.L.midthickness_va_avg.10k_fsavg_L.shape.gii",
+   "fsaverage5.R.midthickness_va_avg.10k_fsavg_R.shape.gii",
+   "fsaverage5_std_sphere.L.10k_fsavg_L.surf.gii",
+   "fsaverage5_std_sphere.R.10k_fsavg_R.surf.gii"
+  ],
+  "parcel_atlas": true
+ },
+ "valid_vertices": 18954,
+ "regression_receipt_max_abs_diff": 2.384185791015625e-07,
+ "free_GiB": 116.5,
+ "all_pass": true
+}

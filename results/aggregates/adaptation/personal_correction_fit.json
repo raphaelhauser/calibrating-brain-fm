@@ -1,0 +1,18 @@
+{
+ "participants": 30,
+ "penalty_counts": {
+  "1e+06": 16,
+  "1e+07": 10,
+  "1e+08": 1,
+  "1e+10": 3
+ },
+ "at_grid_edge": 3,
+ "shared_readout_penalties": {
+  "2": 100000.0,
+  "3": 100000.0,
+  "4": 100000.0,
+  "5": 100000.0
+ },
+ "seconds": 246.9,
+ "fit_record_sha256": "7a585ba2486805d6e0792f85406c8257bcbd60c75468b6566b1b737dcec8dd9f"
+}

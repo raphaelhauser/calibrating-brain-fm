@@ -1,0 +1,57 @@
+{
+ "analysis": "full-cohort learning curves and spatial personalization, receipts",
+ "aggregate_only": true,
+ "hcp_participants": 174,
+ "hcp_families": 89,
+ "hcp_budget_rows": {
+  "a91": {
+   "tfMRI_MOVIE1_7T_AP": 45,
+   "tfMRI_MOVIE2_7T_PA": 46
+  },
+  "a356": {
+   "tfMRI_MOVIE1_7T_AP": 175,
+   "tfMRI_MOVIE2_7T_PA": 181
+  },
+  "a710": {
+   "tfMRI_MOVIE1_7T_AP": 350,
+   "tfMRI_MOVIE2_7T_PA": 360
+  },
+  "a1418": {
+   "tfMRI_MOVIE1_7T_AP": 698,
+   "tfMRI_MOVIE2_7T_PA": 720
+  }
+ },
+ "spacetop_participants": 79,
+ "spacetop_budget_rows": {
+  "a91": {
+   "ses-01": 46,
+   "ses-02": 45
+  },
+  "a356": {
+   "ses-01": 178,
+   "ses-02": 178
+  },
+  "a710": {
+   "ses-01": 355,
+   "ses-02": 355
+  },
+  "a1418": {
+   "ses-01": 709,
+   "ses-02": 709
+  },
+  "a2907": {
+   "ses-01": 1402,
+   "ses-02": 1505
+  }
+ },
+ "valid_vertices": 18954,
+ "searchlights": 18954,
+ "free_gib": 266.44,
+ "weights_91_1418": [
+  0.248361,
+  0.374053,
+  0.251639,
+  0.125947
+ ],
+ "pass": true
+}

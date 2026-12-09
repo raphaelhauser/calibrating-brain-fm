@@ -1,0 +1,202 @@
+{
+  "analysis": "nuisance traces as the prediction target",
+  "description": "The frozen pipeline with the 1000-parcel response replaced by the participant's 15 raw nuisance channels on the identical time grid. Supporting evidence only; it does not substitute for the residualization control.",
+  "aggregate_only": true,
+  "prespecification": "nuisance-control prespecification (fixed before scoring)",
+  "physiological_scope": "No cardiac or respiratory recording exists for the HCP 7T movie runs. The CSF and white-matter means are proxies, not physiological measurements, so this analysis cannot establish complete physiological control.",
+  "design": {
+    "n_subjects": 174,
+    "n_families": 89,
+    "rank_grid": [
+      5,
+      10,
+      20,
+      30,
+      50,
+      100,
+      300,
+      600,
+      1000
+    ],
+    "alpha_grid": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0,
+      10000000.0
+    ],
+    "identical_grids_for_both_representations": true,
+    "nuisance_channels": [
+      "motion_00",
+      "motion_01",
+      "motion_02",
+      "motion_03",
+      "motion_04",
+      "motion_05",
+      "motion_06",
+      "motion_07",
+      "motion_08",
+      "motion_09",
+      "motion_10",
+      "motion_11",
+      "relative_rms",
+      "csf",
+      "wm"
+    ],
+    "primary_endpoint": "all_nonrelative"
+  },
+  "identifiability_floor": {
+    "definition": "feature-free own-minus-all-nonrelative on the repeated test-retest clip, which presents one identical stimulus once per run, after the family-external shared component is removed",
+    "cleared": true,
+    "family_equal_mean": 0.022584217620467535,
+    "ci95_family_bootstrap": [
+      0.0172243652350508,
+      0.02817304097080015
+    ],
+    "p_greater_family_signflip": 9.999000099990002e-05,
+    "n_families": 89,
+    "n_subjects": 174,
+    "n_positive_families": 72,
+    "family_quantiles": {
+      "q10": -0.0093819796779328,
+      "q25": 0.003991690008337058,
+      "q50": 0.02072425767968139,
+      "q75": 0.0372959005011297,
+      "q90": 0.062175922169855805
+    }
+  },
+  "readouts": {
+    "all_nonrelative": {
+      "tribe": {
+        "family_equal_mean": 0.014132600600614319,
+        "ci95_family_bootstrap": [
+          0.01135344081120324,
+          0.01691245445828052
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 76,
+        "family_quantiles": {
+          "q10": -0.0027977499764945206,
+          "q25": 0.004485120452194013,
+          "q50": 0.015638196531877105,
+          "q75": 0.02329814339365366,
+          "q90": 0.03140874444231453
+        }
+      },
+      "upstream": {
+        "family_equal_mean": 0.005653436146651671,
+        "ci95_family_bootstrap": [
+          0.00042515744625899255,
+          0.010902398698722534
+        ],
+        "p_greater_family_signflip": 0.016198380161983803,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 52,
+        "family_quantiles": {
+          "q10": -0.01929385571324784,
+          "q25": -0.011655423198477557,
+          "q50": 0.006436191285060137,
+          "q75": 0.022124786690214004,
+          "q90": 0.03266801534688896
+        }
+      },
+      "tribe_minus_upstream": {
+        "family_equal_mean": 0.008479164453962646,
+        "ci95_family_bootstrap": [
+          0.0023104129665059594,
+          0.014683216609452016
+        ],
+        "p_greater_family_signflip": 0.0040995900409959,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 55,
+        "family_quantiles": {
+          "q10": -0.02928344913471469,
+          "q25": -0.011826834102379074,
+          "q50": 0.005623153391519385,
+          "q75": 0.030390277271943378,
+          "q90": 0.048655837864131544
+        }
+      },
+      "per_movie_difference": {
+        "MOVIE1": 0.006433836775582032,
+        "MOVIE2": 0.008803091865176691,
+        "MOVIE3": 0.009191831809124704,
+        "MOVIE4": 0.00948789736596716
+      },
+      "difference_over_tribe_level": 0.5999719863019458,
+      "outcome": "WARNING"
+    },
+    "legacy_cyclic": {
+      "tribe": {
+        "family_equal_mean": 0.013899641267360617,
+        "ci95_family_bootstrap": [
+          0.010650100540235513,
+          0.01718216492155503
+        ],
+        "p_greater_family_signflip": 9.999000099990002e-05,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 70,
+        "family_quantiles": {
+          "q10": -0.006101794690073355,
+          "q25": 0.002296788078172781,
+          "q50": 0.014822392841428394,
+          "q75": 0.023637398580780976,
+          "q90": 0.0354579211051057
+        }
+      },
+      "upstream": {
+        "family_equal_mean": 0.005339392311220438,
+        "ci95_family_bootstrap": [
+          -0.0009706678955013724,
+          0.011549886959176652
+        ],
+        "p_greater_family_signflip": 0.04999500049995,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 58,
+        "family_quantiles": {
+          "q10": -0.03596673264887528,
+          "q25": -0.013916383965957957,
+          "q50": 0.005767510981240745,
+          "q75": 0.020434544787608474,
+          "q90": 0.04150220658364785
+        }
+      },
+      "tribe_minus_upstream": {
+        "family_equal_mean": 0.00856024895614018,
+        "ci95_family_bootstrap": [
+          0.0010026058616564213,
+          0.01629141680318974
+        ],
+        "p_greater_family_signflip": 0.016198380161983803,
+        "n_families": 89,
+        "n_subjects": 174,
+        "n_positive_families": 57,
+        "family_quantiles": {
+          "q10": -0.026882151812716235,
+          "q25": -0.01796418679554391,
+          "q50": 0.008301620228767827,
+          "q75": 0.03375506077181397,
+          "q90": 0.05649753724546131
+        }
+      },
+      "per_movie_difference": {
+        "MOVIE1": 0.00848664995986489,
+        "MOVIE2": 0.008144781110288804,
+        "MOVIE3": 0.005631865058976422,
+        "MOVIE4": 0.011977699695430609
+      },
+      "difference_over_tribe_level": 0.6158611428513272,
+      "outcome": "WARNING"
+    }
+  },
+  "interpretation_boundary": "A floor that does not exclude zero makes this arm vacuous: the target carries no participant-specific stimulus-locked structure, so a near-zero paired difference is uninformative in either direction."
+}
